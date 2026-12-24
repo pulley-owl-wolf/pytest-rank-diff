@@ -1,0 +1,8 @@
+# local ignores - pulley-owl-wolf
+*.swo
+.cache/
+.direnv/
+build/
+__pycache__/
+.venv/
+*.pyc
