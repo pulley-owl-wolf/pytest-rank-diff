@@ -1,0 +1,1 @@
+Ranks pytest durations from a report file path argument and emits a unified diff against the baseline using UTC timestamps only.
